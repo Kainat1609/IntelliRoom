@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp" android:height="800dp" android:viewportWidth="360" android:viewportHeight="800">
+    <!-- Top subtle background waves / decorative lines -->
+    <path android:fillColor="#00000000" android:fillAlpha="1" android:strokeColor="#6FB8EA" android:strokeWidth="1.5" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M0,62 C90,44 240,52 360,150" />
+    <path android:fillColor="#00000000" android:fillAlpha="1" android:strokeColor="#6FB8EA" android:strokeWidth="1.5" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M0,120 C110,92 260,96 360,165" />
+
+    <!-- Bottom wave layers -->
+    <path android:fillColor="#E1F2FE" android:fillAlpha="0.6" android:strokeColor="#7AC2F3" android:strokeWidth="1" android:pathData="M0,700 C100,670 260,730 360,680 L360,800 L0,800 Z" />
+    <path android:fillColor="#BBE2FC" android:fillAlpha="0.7" android:strokeColor="#54A6D8" android:strokeWidth="1" android:pathData="M0,740 C120,710 240,770 360,720 L360,800 L0,800 Z" />
+
+    <!-- Soft accent circles in top/corner areas only (away from text) -->
+    <path android:fillColor="#7AE0F9" android:fillAlpha="0.7" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M24,165 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.6" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M299,176 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0" />
+    <path android:fillColor="#E2B15C" android:fillAlpha="0.7" android:strokeLineJoin="round" android:strokeLineCap="round" android:pathData="M286,105 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+</vector>

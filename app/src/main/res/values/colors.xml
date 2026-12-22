@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0A78F0</color>
+    <color name="primary_dark">#073255</color>
+    <color name="accent">#00C6FF</color>
+    <color name="navy">#073255</color>
+    <color name="navy_soft">#0B3A66</color>
+    <color name="icon_cyan">#2FB0E6</color>
+    <color name="text_primary">#12263A</color>
+    <color name="text_secondary">#5F6B76</color>
+    <color name="hint_gray">#6F7782</color>
+    <color name="field_fill">#FFFFFF</color>
+    <color name="field_stroke">#8A8F98</color>
+    <color name="sky_top">#99D1F4</color>
+    <color name="sky_mid">#D0EAFA</color>
+    <color name="sky_bottom">#FFFFFF</color>
+    <color name="grad_start">#0070FF</color>
+    <color name="grad_end">#00C6FF</color>
+    <color name="warning">#FFE082</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sky-blue to white screen background (full opacity, no illustration here) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="270" android:startColor="@color/sky_top"
+        android:centerColor="@color/sky_mid" android:endColor="@color/sky_bottom" />
+</shape>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591942705538",
+    "project_id": "intelliroom-a62d6",
+    "storage_bucket": "intelliroom-a62d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591942705538:android:49a7fb7483ff463866ef9b",
+        "android_client_info": {
+          "package_name": "com.intelliroom.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk43DaWxy3qjKJJjOHKcq6VDk-YNoRwsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

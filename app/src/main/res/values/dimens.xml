@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">22dp</dimen>
+    <dimen name="logo_size">56dp</dimen>
+    <dimen name="title_size">22sp</dimen>
+    <dimen name="field_gap">8dp</dimen>
+    <dimen name="field_pad_v">12dp</dimen>
+    <dimen name="btn_height">48dp</dimen>
+    <dimen name="section_gap">10dp</dimen>
+</resources>
